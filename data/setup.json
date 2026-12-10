@@ -1,0 +1,554 @@
+{
+ "wells": {
+  "A01": {
+   "role": "sample",
+   "channel": "GFP",
+   "name": "S1-synGFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A02": {
+   "role": "sample",
+   "channel": "GFP",
+   "name": "S1-synGFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A03": {
+   "role": "sample",
+   "channel": "GFP",
+   "name": "S2-tefGFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A04": {
+   "role": "sample",
+   "channel": "GFP",
+   "name": "S2-tefGFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A05": {
+   "role": "sample",
+   "channel": "RFP",
+   "name": "S3-synRFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A06": {
+   "role": "sample",
+   "channel": "RFP",
+   "name": "S3-synRFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "A07": {
+   "role": "control",
+   "channel": "both",
+   "name": "Control",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 3
+  },
+  "B01": {
+   "role": "sample",
+   "channel": "RFP",
+   "name": "S4-tefRFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B02": {
+   "role": "sample",
+   "channel": "RFP",
+   "name": "S4-tefRFP",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B03": {
+   "role": "reference",
+   "protein": "PGK1",
+   "localization": "cytoplasm",
+   "channel": "GFP",
+   "name": "PGK1-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B04": {
+   "role": "reference",
+   "protein": "PGK1",
+   "localization": "cytoplasm",
+   "channel": "RFP",
+   "name": "PGK1-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B05": {
+   "role": "reference",
+   "protein": "MSN5",
+   "localization": "nucleus",
+   "channel": "GFP",
+   "name": "Msn5-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B06": {
+   "role": "reference",
+   "protein": "MSN5",
+   "localization": "nucleus",
+   "channel": "RFP",
+   "name": "Msn5-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "B07": {
+   "role": "control",
+   "channel": "both",
+   "name": "Control",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "C01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C03": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C04": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C05": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C06": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "C07": {
+   "role": "control",
+   "channel": "both",
+   "name": "Control",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "D01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "D02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "D03": {
+   "role": "reference",
+   "protein": "ENO2",
+   "localization": "cytoplasm",
+   "channel": "GFP",
+   "name": "ENO2-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "D04": {
+   "role": "reference",
+   "protein": "ENO2",
+   "localization": "cytoplasm",
+   "channel": "RFP",
+   "name": "ENO2-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "D05": {
+   "role": "reference",
+   "protein": "SEM1",
+   "localization": "nucleus",
+   "channel": "GFP",
+   "name": "SEM1-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "D06": {
+   "role": "reference",
+   "protein": "SEM1",
+   "localization": "nucleus",
+   "channel": "RFP",
+   "name": "SEM1-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "D07": {
+   "role": "blank",
+   "channel": "both",
+   "name": "blank",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "E01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E03": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E04": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E05": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E06": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "E07": {
+   "role": "blank",
+   "channel": "both",
+   "name": "blank",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "F01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "F02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "F03": {
+   "role": "reference",
+   "protein": "CDC19",
+   "localization": "cytoplasm",
+   "channel": "GFP",
+   "name": "CDC19-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "F04": {
+   "role": "reference",
+   "protein": "CDC19",
+   "localization": "cytoplasm",
+   "channel": "RFP",
+   "name": "CDC19-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "F05": {
+   "role": "reference",
+   "protein": "PDR5",
+   "localization": "plasma membrane",
+   "channel": "GFP",
+   "name": "PDR5-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "F06": {
+   "role": "reference",
+   "protein": "PDR5",
+   "localization": "plasma membrane",
+   "channel": "RFP",
+   "name": "PDR5-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "F07": {
+   "role": "blank",
+   "channel": "both",
+   "name": "blank",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "G01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G03": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G04": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G05": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G06": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "G07": {
+   "role": "flat",
+   "channel": "GFP",
+   "name": "mNG-max",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "H01": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "H02": {
+   "role": "ignore",
+   "channel": "both",
+   "name": "-",
+   "has_images": false,
+   "seg": "CP",
+   "n_pos": 0
+  },
+  "H03": {
+   "role": "wildtype",
+   "channel": "both",
+   "name": "BY4741",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 3
+  },
+  "H04": {
+   "role": "wildtype",
+   "channel": "both",
+   "name": "YDK901-1",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "H05": {
+   "role": "reference",
+   "protein": "SNQ2",
+   "localization": "plasma membrane",
+   "channel": "GFP",
+   "name": "SNQ2-mNG",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "H06": {
+   "role": "reference",
+   "protein": "SNQ2",
+   "localization": "plasma membrane",
+   "channel": "RFP",
+   "name": "SNQ2-mSc",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  },
+  "H07": {
+   "role": "flat",
+   "channel": "RFP",
+   "name": "mSc-max",
+   "has_images": true,
+   "seg": "CP",
+   "n_pos": 4
+  }
+ },
+ "params": {
+  "cp_model": "yeast_BF_cp3",
+  "cp_diameter": 45,
+  "cp_flow_threshold": 0.4,
+  "cp_cellprob_threshold": 0,
+  "cp_invert": false,
+  "cp_check_ratio": 0.5,
+  "seg_sigma": 2,
+  "seg_k": 6,
+  "bf_thr_max": 0.03,
+  "bf_shrink": 3,
+  "bf_max_rel": 1,
+  "dense_bf_range": 0.6,
+  "dense_dark_thr": 0.03,
+  "dense_split_h": 2,
+  "dense_grow": 6,
+  "max_bf_range": 1.08,
+  "min_area": 700,
+  "max_area": 8000,
+  "min_solidity": 0.8,
+  "split_min_dist": 14,
+  "exclude_border": true,
+  "bg_dilate": 15,
+  "edge_erode": 2,
+  "nuc_frac": 0.5,
+  "nuc_min_px": 15,
+  "nuc_max_frac": 0.45,
+  "nuc_contrast_k": 3,
+  "nuc_radius": 9,
+  "ring_gap": 2,
+  "ring_width": 5
+ },
+ "copies": {
+  "PGK1": null,
+  "ENO2": null,
+  "CDC19": null,
+  "SEM1": null,
+  "MSN5": null,
+  "PDR5": null,
+  "SNQ2": null
+ },
+ "localization": {
+  "PGK1": "cytoplasm",
+  "ENO2": "cytoplasm",
+  "CDC19": "cytoplasm",
+  "SEM1": "nucleus",
+  "MSN5": "nucleus",
+  "PDR5": "plasma membrane",
+  "SNQ2": "plasma membrane"
+ },
+ "af_wells": [
+  "A07",
+  "B07",
+  "C07"
+ ],
+ "flat_wells": {
+  "GFP": "G07",
+  "RFP": "H07"
+ },
+ "excluded": [
+  "A06_P2",
+  "A06_P3",
+  "A07_P0",
+  "A07_P1",
+  "A07_P2",
+  "B02_P2",
+  "H03_P0",
+  "H06_P3"
+ ],
+ "brightness": {
+  "GFP": 1,
+  "RFP": 1
+ },
+ "calib_mode": "log_slope1"
+}

@@ -1,0 +1,2228 @@
+[
+ {
+  "well": "A01",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 96,
+  "bf_range": 0.414,
+  "n_classic": 84,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 249.06582641601562,
+   "RFP": 60.04290771484375,
+   "BFP": 216.0
+  },
+  "noise": {
+   "GFP": 9.946187973022461,
+   "RFP": 6.033402919769287,
+   "BFP": 26.16245460510254
+  },
+  "qc": "A01_P0.jpg"
+ },
+ {
+  "well": "A01",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 35,
+  "bf_range": 0.168,
+  "n_classic": 32,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 265.6723327636719,
+   "RFP": 56.10559844970703,
+   "BFP": 213.0
+  },
+  "noise": {
+   "GFP": 9.65060043334961,
+   "RFP": 4.716989517211914,
+   "BFP": 26.187698364257812
+  },
+  "qc": "A01_P1.jpg"
+ },
+ {
+  "well": "A01",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 327,
+  "bf_range": 0.746,
+  "n_classic": 374,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 272.9266662597656,
+   "RFP": 59.25893783569336,
+   "BFP": 248.0
+  },
+  "noise": {
+   "GFP": 10.488237380981445,
+   "RFP": 4.339595317840576,
+   "BFP": 30.35099220275879
+  },
+  "qc": "A01_P2.jpg"
+ },
+ {
+  "well": "A01",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 285,
+  "bf_range": 0.765,
+  "n_classic": 307,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 273.44476318359375,
+   "RFP": 62.483280181884766,
+   "BFP": 243.0
+  },
+  "noise": {
+   "GFP": 9.844898223876953,
+   "RFP": 4.525670051574707,
+   "BFP": 31.531967163085938
+  },
+  "qc": "A01_P3.jpg"
+ },
+ {
+  "well": "A02",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 73,
+  "bf_range": 0.333,
+  "n_classic": 37,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 269.9396667480469,
+   "RFP": 59.03187942504883,
+   "BFP": 222.0
+  },
+  "noise": {
+   "GFP": 9.598333358764648,
+   "RFP": 4.688290596008301,
+   "BFP": 24.556577682495117
+  },
+  "qc": "A02_P0.jpg"
+ },
+ {
+  "well": "A02",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 76,
+  "bf_range": 0.355,
+  "n_classic": 74,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 268.50494384765625,
+   "RFP": 55.95964431762695,
+   "BFP": 218.0
+  },
+  "noise": {
+   "GFP": 9.804977416992188,
+   "RFP": 4.576825141906738,
+   "BFP": 25.132305145263672
+  },
+  "qc": "A02_P1.jpg"
+ },
+ {
+  "well": "A02",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 122,
+  "bf_range": 0.511,
+  "n_classic": 50,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.31268310546875,
+   "RFP": 52.30438995361328,
+   "BFP": 219.0
+  },
+  "noise": {
+   "GFP": 9.293500900268555,
+   "RFP": 4.2618937492370605,
+   "BFP": 23.8615665435791
+  },
+  "qc": "A02_P2.jpg"
+ },
+ {
+  "well": "A02",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 178,
+  "bf_range": 0.625,
+  "n_classic": 173,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 266.64874267578125,
+   "RFP": 54.54911422729492,
+   "BFP": 222.0
+  },
+  "noise": {
+   "GFP": 9.262674331665039,
+   "RFP": 4.218812942504883,
+   "BFP": 28.698589324951172
+  },
+  "qc": "A02_P3.jpg"
+ },
+ {
+  "well": "A03",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 170,
+  "bf_range": 0.546,
+  "n_classic": 150,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 321.01995849609375,
+   "RFP": 59.25909423828125,
+   "BFP": 232.0
+  },
+  "noise": {
+   "GFP": 34.727420806884766,
+   "RFP": 4.887223720550537,
+   "BFP": 32.05472183227539
+  },
+  "qc": "A03_P0.jpg"
+ },
+ {
+  "well": "A03",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 41,
+  "bf_range": 0.252,
+  "n_classic": 39,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 279.1529541015625,
+   "RFP": 52.236263275146484,
+   "BFP": 207.0
+  },
+  "noise": {
+   "GFP": 13.381464004516602,
+   "RFP": 4.392726421356201,
+   "BFP": 24.189605712890625
+  },
+  "qc": "A03_P1.jpg"
+ },
+ {
+  "well": "A03",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 70,
+  "bf_range": 0.357,
+  "n_classic": 72,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 275.26177978515625,
+   "RFP": 44.96923065185547,
+   "BFP": 223.0
+  },
+  "noise": {
+   "GFP": 14.031561851501465,
+   "RFP": 5.282610893249512,
+   "BFP": 40.564449310302734
+  },
+  "qc": "A03_P2.jpg"
+ },
+ {
+  "well": "A03",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 56,
+  "bf_range": 0.283,
+  "n_classic": 48,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 276.5422668457031,
+   "RFP": 51.68788146972656,
+   "BFP": 210.0
+  },
+  "noise": {
+   "GFP": 13.480204582214355,
+   "RFP": 3.9346766471862793,
+   "BFP": 25.408023834228516
+  },
+  "qc": "A03_P3.jpg"
+ },
+ {
+  "well": "A04",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 70,
+  "bf_range": 0.401,
+  "n_classic": 69,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 290.911376953125,
+   "RFP": 57.87586975097656,
+   "BFP": 222.0
+  },
+  "noise": {
+   "GFP": 18.33242416381836,
+   "RFP": 5.478641986846924,
+   "BFP": 26.012088775634766
+  },
+  "qc": "A04_P0.jpg"
+ },
+ {
+  "well": "A04",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 574,
+  "bf_range": 0.863,
+  "n_classic": 653,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 497.36309814453125,
+   "RFP": 56.34919357299805,
+   "BFP": 299.0
+  },
+  "noise": {
+   "GFP": 113.26427459716797,
+   "RFP": 4.456732273101807,
+   "BFP": 59.784515380859375
+  },
+  "qc": "A04_P1.jpg"
+ },
+ {
+  "well": "A04",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 649,
+  "bf_range": 0.915,
+  "n_classic": 769,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 549.1055297851562,
+   "RFP": 51.794708251953125,
+   "BFP": 303.0
+  },
+  "noise": {
+   "GFP": 104.16055297851562,
+   "RFP": 4.1389641761779785,
+   "BFP": 47.16530990600586
+  },
+  "qc": "A04_P2.jpg"
+ },
+ {
+  "well": "A04",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 107,
+  "bf_range": 0.535,
+  "n_classic": 107,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 295.3802490234375,
+   "RFP": 52.07201385498047,
+   "BFP": 221.0
+  },
+  "noise": {
+   "GFP": 18.15729331970215,
+   "RFP": 4.268200874328613,
+   "BFP": 27.662153244018555
+  },
+  "qc": "A04_P3.jpg"
+ },
+ {
+  "well": "A05",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 136,
+  "bf_range": 0.614,
+  "n_classic": 142,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 270.0558776855469,
+   "RFP": 66.18159484863281,
+   "BFP": 223.0
+  },
+  "noise": {
+   "GFP": 10.768043518066406,
+   "RFP": 9.123361587524414,
+   "BFP": 20.685649871826172
+  },
+  "qc": "A05_P0.jpg"
+ },
+ {
+  "well": "A05",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 780,
+  "bf_range": 1.061,
+  "n_classic": 858,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 283.3719177246094,
+   "RFP": 170.0026397705078,
+   "BFP": 373.0
+  },
+  "noise": {
+   "GFP": 12.233428001403809,
+   "RFP": 31.992185592651367,
+   "BFP": 70.5409927368164
+  },
+  "qc": "A05_P1.jpg"
+ },
+ {
+  "well": "A05",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 145,
+  "bf_range": 0.607,
+  "n_classic": 161,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 263.21728515625,
+   "RFP": 61.450443267822266,
+   "BFP": 227.0
+  },
+  "noise": {
+   "GFP": 8.686376571655273,
+   "RFP": 7.003816604614258,
+   "BFP": 29.23151969909668
+  },
+  "qc": "A05_P2.jpg"
+ },
+ {
+  "well": "A05",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 733,
+  "bf_range": 0.995,
+  "n_classic": 759,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 266.5134582519531,
+   "RFP": 130.1284637451172,
+   "BFP": 328.0
+  },
+  "noise": {
+   "GFP": 9.5653657913208,
+   "RFP": 24.56578826904297,
+   "BFP": 53.232643127441406
+  },
+  "qc": "A05_P3.jpg"
+ },
+ {
+  "well": "A06",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 159,
+  "bf_range": 0.59,
+  "n_classic": 152,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 271.0914306640625,
+   "RFP": 68.02992248535156,
+   "BFP": 230.0
+  },
+  "noise": {
+   "GFP": 9.653239250183105,
+   "RFP": 8.725435256958008,
+   "BFP": 34.201393127441406
+  },
+  "qc": "A06_P0.jpg"
+ },
+ {
+  "well": "A06",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 84,
+  "bf_range": 0.514,
+  "n_classic": 84,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 260.77581787109375,
+   "RFP": 63.28009033203125,
+   "BFP": 224.0
+  },
+  "noise": {
+   "GFP": 9.031006813049316,
+   "RFP": 7.540714740753174,
+   "BFP": 24.59453582763672
+  },
+  "qc": "A06_P1.jpg"
+ },
+ {
+  "well": "A06",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 693,
+  "bf_range": 1.153,
+  "n_classic": 900,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 279.8881530761719,
+   "RFP": 272.43084716796875,
+   "BFP": 524.0
+  },
+  "noise": {
+   "GFP": 21.076539993286133,
+   "RFP": 122.45246124267578,
+   "BFP": 188.67971801757812
+  },
+  "qc": "A06_P2.jpg"
+ },
+ {
+  "well": "A06",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 753,
+  "bf_range": 1.108,
+  "n_classic": 770,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 263.40008544921875,
+   "RFP": 126.19474792480469,
+   "BFP": 300.0
+  },
+  "noise": {
+   "GFP": 9.460424423217773,
+   "RFP": 27.28788948059082,
+   "BFP": 70.87451934814453
+  },
+  "qc": "A06_P3.jpg"
+ },
+ {
+  "well": "A07",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 0,
+  "bf_range": 1.152,
+  "n_classic": 425,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 97.74811553955078,
+   "RFP": 36.96321487426758,
+   "BFP": 149.0
+  },
+  "noise": {
+   "GFP": 5.520144462585449,
+   "RFP": 3.407113790512085,
+   "BFP": 11.748425483703613
+  },
+  "qc": "A07_P0.jpg"
+ },
+ {
+  "well": "A07",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 0,
+  "bf_range": 1.099,
+  "n_classic": 596,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 86.25244140625,
+   "RFP": 35.41884231567383,
+   "BFP": 134.0
+  },
+  "noise": {
+   "GFP": 5.211154937744141,
+   "RFP": 3.317460060119629,
+   "BFP": 7.084237098693848
+  },
+  "qc": "A07_P1.jpg"
+ },
+ {
+  "well": "A07",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 2,
+  "bf_range": 0.188,
+  "n_classic": 32,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 215.64601135253906,
+   "RFP": 45.782379150390625,
+   "BFP": 149.0
+  },
+  "noise": {
+   "GFP": 9.456859588623047,
+   "RFP": 3.996997117996216,
+   "BFP": 17.22864532470703
+  },
+  "qc": "A07_P2.jpg"
+ },
+ {
+  "well": "B01",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 116,
+  "bf_range": 0.542,
+  "n_classic": 94,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 261.84326171875,
+   "RFP": 89.60435485839844,
+   "BFP": 218.0
+  },
+  "noise": {
+   "GFP": 9.214717864990234,
+   "RFP": 25.93202018737793,
+   "BFP": 28.149290084838867
+  },
+  "qc": "B01_P0.jpg"
+ },
+ {
+  "well": "B01",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 703,
+  "bf_range": 1.027,
+  "n_classic": 721,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 267.43115234375,
+   "RFP": 612.1827392578125,
+   "BFP": 319.0
+  },
+  "noise": {
+   "GFP": 9.954147338867188,
+   "RFP": 159.43429565429688,
+   "BFP": 50.56427001953125
+  },
+  "qc": "B01_P1.jpg"
+ },
+ {
+  "well": "B01",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 84,
+  "bf_range": 0.458,
+  "n_classic": 72,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.2152404785156,
+   "RFP": 84.88343048095703,
+   "BFP": 217.0
+  },
+  "noise": {
+   "GFP": 8.765239715576172,
+   "RFP": 24.16987419128418,
+   "BFP": 30.896472930908203
+  },
+  "qc": "B01_P2.jpg"
+ },
+ {
+  "well": "B01",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 88,
+  "bf_range": 0.433,
+  "n_classic": 71,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.09307861328125,
+   "RFP": 87.3294906616211,
+   "BFP": 216.0
+  },
+  "noise": {
+   "GFP": 9.201103210449219,
+   "RFP": 22.24717903137207,
+   "BFP": 28.432214736938477
+  },
+  "qc": "B01_P3.jpg"
+ },
+ {
+  "well": "B02",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 154,
+  "bf_range": 0.66,
+  "n_classic": 173,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 261.6251220703125,
+   "RFP": 130.31678771972656,
+   "BFP": 223.0
+  },
+  "noise": {
+   "GFP": 9.696259498596191,
+   "RFP": 51.04426574707031,
+   "BFP": 30.60094451904297
+  },
+  "qc": "B02_P0.jpg"
+ },
+ {
+  "well": "B02",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 548,
+  "bf_range": 0.895,
+  "n_classic": 592,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.41790771484375,
+   "RFP": 392.0534362792969,
+   "BFP": 271.0
+  },
+  "noise": {
+   "GFP": 10.339522361755371,
+   "RFP": 126.13101196289062,
+   "BFP": 43.25049591064453
+  },
+  "qc": "B02_P1.jpg"
+ },
+ {
+  "well": "B02",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 1034,
+  "bf_range": 1.441,
+  "n_classic": 813,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 312.0397644042969,
+   "RFP": 2921.759033203125,
+   "BFP": 731.0
+  },
+  "noise": {
+   "GFP": 29.679964065551758,
+   "RFP": 2323.897216796875,
+   "BFP": 426.3521423339844
+  },
+  "qc": "B02_P2.jpg"
+ },
+ {
+  "well": "B02",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 295,
+  "bf_range": 0.722,
+  "n_classic": 313,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 262.1147766113281,
+   "RFP": 196.7659912109375,
+   "BFP": 236.0
+  },
+  "noise": {
+   "GFP": 8.788928985595703,
+   "RFP": 86.86650085449219,
+   "BFP": 32.75334167480469
+  },
+  "qc": "B02_P3.jpg"
+ },
+ {
+  "well": "B03",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 134,
+  "bf_range": 0.547,
+  "n_classic": 36,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 400.8719177246094,
+   "RFP": 51.5403938293457,
+   "BFP": 209.0
+  },
+  "noise": {
+   "GFP": 108.68281555175781,
+   "RFP": 5.022734642028809,
+   "BFP": 26.39293670654297
+  },
+  "qc": "B03_P0.jpg"
+ },
+ {
+  "well": "B03",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 227,
+  "bf_range": 0.696,
+  "n_classic": 220,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 509.02044677734375,
+   "RFP": 55.20846176147461,
+   "BFP": 210.0
+  },
+  "noise": {
+   "GFP": 209.87136840820312,
+   "RFP": 5.376862525939941,
+   "BFP": 27.869770050048828
+  },
+  "qc": "B03_P1.jpg"
+ },
+ {
+  "well": "B03",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 202,
+  "bf_range": 0.707,
+  "n_classic": 200,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 630.9608764648438,
+   "RFP": 49.57575607299805,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 282.5540466308594,
+   "RFP": 3.83378267288208,
+   "BFP": 28.01557731628418
+  },
+  "qc": "B03_P2.jpg"
+ },
+ {
+  "well": "B03",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 76,
+  "bf_range": 0.37,
+  "n_classic": 61,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 357.1289367675781,
+   "RFP": 49.08689498901367,
+   "BFP": 207.0
+  },
+  "noise": {
+   "GFP": 72.19721984863281,
+   "RFP": 4.41610860824585,
+   "BFP": 25.23402214050293
+  },
+  "qc": "B03_P3.jpg"
+ },
+ {
+  "well": "B04",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 88,
+  "bf_range": 0.455,
+  "n_classic": 24,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 265.8604736328125,
+   "RFP": 152.62339782714844,
+   "BFP": 212.0
+  },
+  "noise": {
+   "GFP": 10.273662567138672,
+   "RFP": 84.81201934814453,
+   "BFP": 22.769935607910156
+  },
+  "qc": "B04_P0.jpg"
+ },
+ {
+  "well": "B04",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 17,
+  "bf_range": 0.133,
+  "n_classic": 11,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.59075927734375,
+   "RFP": 81.2867202758789,
+   "BFP": 211.0
+  },
+  "noise": {
+   "GFP": 10.356954574584961,
+   "RFP": 14.86532974243164,
+   "BFP": 23.940855026245117
+  },
+  "qc": "B04_P1.jpg"
+ },
+ {
+  "well": "B04",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 193,
+  "bf_range": 0.602,
+  "n_classic": 176,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 241.486328125,
+   "RFP": 262.5098571777344,
+   "BFP": 197.0
+  },
+  "noise": {
+   "GFP": 9.367782592773438,
+   "RFP": 144.46270751953125,
+   "BFP": 23.443931579589844
+  },
+  "qc": "B04_P2.jpg"
+ },
+ {
+  "well": "B04",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 110,
+  "bf_range": 0.427,
+  "n_classic": 25,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.4768981933594,
+   "RFP": 175.5177001953125,
+   "BFP": 201.0
+  },
+  "noise": {
+   "GFP": 9.098421096801758,
+   "RFP": 88.9300308227539,
+   "BFP": 23.60396385192871
+  },
+  "qc": "B04_P3.jpg"
+ },
+ {
+  "well": "B05",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 40,
+  "bf_range": 0.174,
+  "n_classic": 40,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 262.36529541015625,
+   "RFP": 50.01874542236328,
+   "BFP": 208.0
+  },
+  "noise": {
+   "GFP": 9.47919750213623,
+   "RFP": 4.297257900238037,
+   "BFP": 23.750703811645508
+  },
+  "qc": "B05_P0.jpg"
+ },
+ {
+  "well": "B05",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 469,
+  "bf_range": 0.898,
+  "n_classic": 550,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 269.78070068359375,
+   "RFP": 77.23661041259766,
+   "BFP": 214.0
+  },
+  "noise": {
+   "GFP": 9.786619186401367,
+   "RFP": 15.332653045654297,
+   "BFP": 26.59345054626465
+  },
+  "qc": "B05_P1.jpg"
+ },
+ {
+  "well": "B05",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 413,
+  "bf_range": 0.845,
+  "n_classic": 467,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 263.18914794921875,
+   "RFP": 74.29522705078125,
+   "BFP": 208.0
+  },
+  "noise": {
+   "GFP": 9.078617095947266,
+   "RFP": 14.763298034667969,
+   "BFP": 27.069982528686523
+  },
+  "qc": "B05_P2.jpg"
+ },
+ {
+  "well": "B05",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 553,
+  "bf_range": 0.87,
+  "n_classic": 595,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 266.640869140625,
+   "RFP": 94.78743743896484,
+   "BFP": 210.0
+  },
+  "noise": {
+   "GFP": 9.434009552001953,
+   "RFP": 28.162368774414062,
+   "BFP": 25.651750564575195
+  },
+  "qc": "B05_P3.jpg"
+ },
+ {
+  "well": "B06",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 135,
+  "bf_range": 0.599,
+  "n_classic": 119,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 260.30126953125,
+   "RFP": 50.93367004394531,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 9.774368286132812,
+   "RFP": 4.102416515350342,
+   "BFP": 25.245485305786133
+  },
+  "qc": "B06_P0.jpg"
+ },
+ {
+  "well": "B06",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 615,
+  "bf_range": 0.922,
+  "n_classic": 670,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 264.3158264160156,
+   "RFP": 68.18435668945312,
+   "BFP": 215.0
+  },
+  "noise": {
+   "GFP": 9.009417533874512,
+   "RFP": 10.331633567810059,
+   "BFP": 29.08783721923828
+  },
+  "qc": "B06_P1.jpg"
+ },
+ {
+  "well": "B06",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 649,
+  "bf_range": 0.888,
+  "n_classic": 723,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 252.07833862304688,
+   "RFP": 50.06813049316406,
+   "BFP": 206.0
+  },
+  "noise": {
+   "GFP": 8.837980270385742,
+   "RFP": 4.490344524383545,
+   "BFP": 24.16187286376953
+  },
+  "qc": "B06_P2.jpg"
+ },
+ {
+  "well": "B06",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 758,
+  "bf_range": 0.957,
+  "n_classic": 845,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 253.02774047851562,
+   "RFP": 52.13032150268555,
+   "BFP": 206.0
+  },
+  "noise": {
+   "GFP": 9.023902893066406,
+   "RFP": 4.403602600097656,
+   "BFP": 23.797365188598633
+  },
+  "qc": "B06_P3.jpg"
+ },
+ {
+  "well": "B07",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 231,
+  "bf_range": 0.746,
+  "n_classic": 250,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 265.80181884765625,
+   "RFP": 49.42564010620117,
+   "BFP": 210.0
+  },
+  "noise": {
+   "GFP": 9.305641174316406,
+   "RFP": 4.0005292892456055,
+   "BFP": 25.217164993286133
+  },
+  "qc": "B07_P0.jpg"
+ },
+ {
+  "well": "B07",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 169,
+  "bf_range": 0.675,
+  "n_classic": 190,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 260.97601318359375,
+   "RFP": 49.314998626708984,
+   "BFP": 210.0
+  },
+  "noise": {
+   "GFP": 9.45705795288086,
+   "RFP": 4.03825569152832,
+   "BFP": 24.432947158813477
+  },
+  "qc": "B07_P1.jpg"
+ },
+ {
+  "well": "B07",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 224,
+  "bf_range": 0.741,
+  "n_classic": 262,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 248.7127685546875,
+   "RFP": 40.401695251464844,
+   "BFP": 196.0
+  },
+  "noise": {
+   "GFP": 8.95974349975586,
+   "RFP": 3.4087438583374023,
+   "BFP": 24.11252784729004
+  },
+  "qc": "B07_P2.jpg"
+ },
+ {
+  "well": "B07",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 28,
+  "bf_range": 0.14,
+  "n_classic": 36,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 245.8915252685547,
+   "RFP": 36.24822998046875,
+   "BFP": 188.0
+  },
+  "noise": {
+   "GFP": 9.511774063110352,
+   "RFP": 4.725680828094482,
+   "BFP": 22.619609832763672
+  },
+  "qc": "B07_P3.jpg"
+ },
+ {
+  "well": "C07",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 8,
+  "bf_range": 0.081,
+  "n_classic": 8,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.0171203613281,
+   "RFP": 50.22087478637695,
+   "BFP": 211.0
+  },
+  "noise": {
+   "GFP": 9.311346054077148,
+   "RFP": 4.267701625823975,
+   "BFP": 26.325931549072266
+  },
+  "qc": "C07_P0.jpg"
+ },
+ {
+  "well": "C07",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 6,
+  "bf_range": 0.087,
+  "n_classic": 3,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.1865539550781,
+   "RFP": 50.56214904785156,
+   "BFP": 212.0
+  },
+  "noise": {
+   "GFP": 9.180106163024902,
+   "RFP": 4.289440155029297,
+   "BFP": 24.946075439453125
+  },
+  "qc": "C07_P1.jpg"
+ },
+ {
+  "well": "C07",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 26,
+  "bf_range": 0.134,
+  "n_classic": 15,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 247.50387573242188,
+   "RFP": 40.72563934326172,
+   "BFP": 195.0
+  },
+  "noise": {
+   "GFP": 8.517682075500488,
+   "RFP": 3.52902889251709,
+   "BFP": 22.751422882080078
+  },
+  "qc": "C07_P2.jpg"
+ },
+ {
+  "well": "C07",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 11,
+  "bf_range": 0.085,
+  "n_classic": 9,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 249.87579345703125,
+   "RFP": 41.585174560546875,
+   "BFP": 200.0
+  },
+  "noise": {
+   "GFP": 8.791624069213867,
+   "RFP": 3.513936996459961,
+   "BFP": 24.991777420043945
+  },
+  "qc": "C07_P3.jpg"
+ },
+ {
+  "well": "D03",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 90,
+  "bf_range": 0.456,
+  "n_classic": 74,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 334.0643310546875,
+   "RFP": 40.957698822021484,
+   "BFP": 193.0
+  },
+  "noise": {
+   "GFP": 60.366455078125,
+   "RFP": 3.519193410873413,
+   "BFP": 24.19207000732422
+  },
+  "qc": "D03_P0.jpg"
+ },
+ {
+  "well": "D03",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 97,
+  "bf_range": 0.46,
+  "n_classic": 44,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 312.8529052734375,
+   "RFP": 42.19987869262695,
+   "BFP": 195.0
+  },
+  "noise": {
+   "GFP": 47.54332733154297,
+   "RFP": 3.60044264793396,
+   "BFP": 23.843772888183594
+  },
+  "qc": "D03_P1.jpg"
+ },
+ {
+  "well": "D03",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 53,
+  "bf_range": 0.21,
+  "n_classic": 15,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 287.739501953125,
+   "RFP": 42.879356384277344,
+   "BFP": 195.0
+  },
+  "noise": {
+   "GFP": 22.210676193237305,
+   "RFP": 3.5440170764923096,
+   "BFP": 25.166187286376953
+  },
+  "qc": "D03_P2.jpg"
+ },
+ {
+  "well": "D03",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 43,
+  "bf_range": 0.159,
+  "n_classic": 12,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 280.74658203125,
+   "RFP": 41.49889373779297,
+   "BFP": 192.0
+  },
+  "noise": {
+   "GFP": 20.287216186523438,
+   "RFP": 3.4123337268829346,
+   "BFP": 23.447538375854492
+  },
+  "qc": "D03_P3.jpg"
+ },
+ {
+  "well": "D04",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 482,
+  "bf_range": 0.914,
+  "n_classic": 494,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 257.3394775390625,
+   "RFP": 959.95166015625,
+   "BFP": 207.0
+  },
+  "noise": {
+   "GFP": 9.415191650390625,
+   "RFP": 396.8176574707031,
+   "BFP": 23.18902015686035
+  },
+  "qc": "D04_P0.jpg"
+ },
+ {
+  "well": "D04",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 584,
+  "bf_range": 0.972,
+  "n_classic": 612,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.5685729980469,
+   "RFP": 1279.3338623046875,
+   "BFP": 209.0
+  },
+  "noise": {
+   "GFP": 9.746027946472168,
+   "RFP": 411.72015380859375,
+   "BFP": 25.963909149169922
+  },
+  "qc": "D04_P1.jpg"
+ },
+ {
+  "well": "D04",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 458,
+  "bf_range": 0.854,
+  "n_classic": 446,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.85064697265625,
+   "RFP": 980.7860107421875,
+   "BFP": 207.0
+  },
+  "noise": {
+   "GFP": 9.465811729431152,
+   "RFP": 413.7341613769531,
+   "BFP": 24.53708267211914
+  },
+  "qc": "D04_P2.jpg"
+ },
+ {
+  "well": "D04",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 682,
+  "bf_range": 1.01,
+  "n_classic": 691,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 260.13568115234375,
+   "RFP": 1582.04296875,
+   "BFP": 214.0
+  },
+  "noise": {
+   "GFP": 9.033931732177734,
+   "RFP": 431.890869140625,
+   "BFP": 21.988122940063477
+  },
+  "qc": "D04_P3.jpg"
+ },
+ {
+  "well": "D05",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 114,
+  "bf_range": 0.547,
+  "n_classic": 101,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.9405517578125,
+   "RFP": 41.18049240112305,
+   "BFP": 193.0
+  },
+  "noise": {
+   "GFP": 12.203997611999512,
+   "RFP": 3.4808871746063232,
+   "BFP": 21.987796783447266
+  },
+  "qc": "D05_P0.jpg"
+ },
+ {
+  "well": "D05",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 94,
+  "bf_range": 0.467,
+  "n_classic": 84,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 265.4976806640625,
+   "RFP": 47.04793167114258,
+   "BFP": 203.0
+  },
+  "noise": {
+   "GFP": 11.594841957092285,
+   "RFP": 3.9134695529937744,
+   "BFP": 24.541221618652344
+  },
+  "qc": "D05_P1.jpg"
+ },
+ {
+  "well": "D05",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 275,
+  "bf_range": 0.737,
+  "n_classic": 282,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 287.1275634765625,
+   "RFP": 47.165374755859375,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 16.48613929748535,
+   "RFP": 3.738053560256958,
+   "BFP": 24.631450653076172
+  },
+  "qc": "D05_P2.jpg"
+ },
+ {
+  "well": "D05",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 93,
+  "bf_range": 0.473,
+  "n_classic": 88,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 262.85748291015625,
+   "RFP": 45.01567077636719,
+   "BFP": 201.0
+  },
+  "noise": {
+   "GFP": 12.246881484985352,
+   "RFP": 3.7313671112060547,
+   "BFP": 23.144968032836914
+  },
+  "qc": "D05_P3.jpg"
+ },
+ {
+  "well": "D06",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 607,
+  "bf_range": 0.933,
+  "n_classic": 674,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.12060546875,
+   "RFP": 57.127296447753906,
+   "BFP": 206.0
+  },
+  "noise": {
+   "GFP": 9.57809829711914,
+   "RFP": 6.083662986755371,
+   "BFP": 23.309127807617188
+  },
+  "qc": "D06_P0.jpg"
+ },
+ {
+  "well": "D06",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 321,
+  "bf_range": 0.835,
+  "n_classic": 359,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.6924133300781,
+   "RFP": 50.82671356201172,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 9.236530303955078,
+   "RFP": 4.710671424865723,
+   "BFP": 26.51816177368164
+  },
+  "qc": "D06_P1.jpg"
+ },
+ {
+  "well": "D06",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 445,
+  "bf_range": 0.87,
+  "n_classic": 509,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.3731689453125,
+   "RFP": 53.06127166748047,
+   "BFP": 204.0
+  },
+  "noise": {
+   "GFP": 9.258707046508789,
+   "RFP": 5.915714740753174,
+   "BFP": 27.160015106201172
+  },
+  "qc": "D06_P2.jpg"
+ },
+ {
+  "well": "D06",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 505,
+  "bf_range": 0.883,
+  "n_classic": 531,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 259.0386047363281,
+   "RFP": 54.0396728515625,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 9.489720344543457,
+   "RFP": 5.696822166442871,
+   "BFP": 27.05913543701172
+  },
+  "qc": "D06_P3.jpg"
+ },
+ {
+  "well": "F03",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 517,
+  "bf_range": 0.975,
+  "n_classic": 490,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 1994.7701416015625,
+   "RFP": 52.34250259399414,
+   "BFP": 217.0
+  },
+  "noise": {
+   "GFP": 781.3967895507812,
+   "RFP": 4.059433460235596,
+   "BFP": 23.731887817382812
+  },
+  "qc": "F03_P0.jpg"
+ },
+ {
+  "well": "F03",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 565,
+  "bf_range": 1.02,
+  "n_classic": 516,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 2011.458740234375,
+   "RFP": 42.29732131958008,
+   "BFP": 207.0
+  },
+  "noise": {
+   "GFP": 734.9259033203125,
+   "RFP": 5.30615234375,
+   "BFP": 22.205175399780273
+  },
+  "qc": "F03_P1.jpg"
+ },
+ {
+  "well": "F03",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 536,
+  "bf_range": 0.965,
+  "n_classic": 490,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 1660.4254150390625,
+   "RFP": 43.5803337097168,
+   "BFP": 203.0
+  },
+  "noise": {
+   "GFP": 686.1069946289062,
+   "RFP": 3.4200692176818848,
+   "BFP": 21.949819564819336
+  },
+  "qc": "F03_P2.jpg"
+ },
+ {
+  "well": "F03",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 198,
+  "bf_range": 0.721,
+  "n_classic": 211,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 677.2433471679688,
+   "RFP": 44.62859344482422,
+   "BFP": 202.0
+  },
+  "noise": {
+   "GFP": 270.3933410644531,
+   "RFP": 4.122091293334961,
+   "BFP": 24.791889190673828
+  },
+  "qc": "F03_P3.jpg"
+ },
+ {
+  "well": "F04",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 153,
+  "bf_range": 0.601,
+  "n_classic": 144,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 260.6319580078125,
+   "RFP": 164.6027069091797,
+   "BFP": 205.0
+  },
+  "noise": {
+   "GFP": 9.993638038635254,
+   "RFP": 96.77879333496094,
+   "BFP": 22.07707405090332
+  },
+  "qc": "F04_P0.jpg"
+ },
+ {
+  "well": "F04",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 138,
+  "bf_range": 0.592,
+  "n_classic": 33,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 266.70867919921875,
+   "RFP": 186.49945068359375,
+   "BFP": 209.0
+  },
+  "noise": {
+   "GFP": 10.095724105834961,
+   "RFP": 95.6978759765625,
+   "BFP": 24.83272361755371
+  },
+  "qc": "F04_P1.jpg"
+ },
+ {
+  "well": "F04",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 225,
+  "bf_range": 0.723,
+  "n_classic": 219,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 257.3145751953125,
+   "RFP": 420.87158203125,
+   "BFP": 198.0
+  },
+  "noise": {
+   "GFP": 9.185073852539062,
+   "RFP": 238.01905822753906,
+   "BFP": 24.034957885742188
+  },
+  "qc": "F04_P2.jpg"
+ },
+ {
+  "well": "F04",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 88,
+  "bf_range": 0.435,
+  "n_classic": 72,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 253.06964111328125,
+   "RFP": 145.24266052246094,
+   "BFP": 192.0
+  },
+  "noise": {
+   "GFP": 8.996459007263184,
+   "RFP": 70.44110870361328,
+   "BFP": 22.736312866210938
+  },
+  "qc": "F04_P3.jpg"
+ },
+ {
+  "well": "F05",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 86,
+  "bf_range": 0.388,
+  "n_classic": 25,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 272.15789794921875,
+   "RFP": 52.68754196166992,
+   "BFP": 214.0
+  },
+  "noise": {
+   "GFP": 10.739133834838867,
+   "RFP": 4.000337600708008,
+   "BFP": 23.810218811035156
+  },
+  "qc": "F05_P0.jpg"
+ },
+ {
+  "well": "F05",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 145,
+  "bf_range": 0.586,
+  "n_classic": 19,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 268.404541015625,
+   "RFP": 49.252166748046875,
+   "BFP": 209.0
+  },
+  "noise": {
+   "GFP": 11.031722068786621,
+   "RFP": 4.1648688316345215,
+   "BFP": 25.423381805419922
+  },
+  "qc": "F05_P1.jpg"
+ },
+ {
+  "well": "F05",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 80,
+  "bf_range": 0.399,
+  "n_classic": 77,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 261.3740234375,
+   "RFP": 43.597862243652344,
+   "BFP": 201.0
+  },
+  "noise": {
+   "GFP": 10.222172737121582,
+   "RFP": 3.7212343215942383,
+   "BFP": 22.525821685791016
+  },
+  "qc": "F05_P2.jpg"
+ },
+ {
+  "well": "F05",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 188,
+  "bf_range": 0.675,
+  "n_classic": 192,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 261.90679931640625,
+   "RFP": 41.48167419433594,
+   "BFP": 195.0
+  },
+  "noise": {
+   "GFP": 10.873297691345215,
+   "RFP": 3.4292216300964355,
+   "BFP": 22.434741973876953
+  },
+  "qc": "F05_P3.jpg"
+ },
+ {
+  "well": "F06",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 191,
+  "bf_range": 0.701,
+  "n_classic": 189,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.0268249511719,
+   "RFP": 55.02091979980469,
+   "BFP": 202.0
+  },
+  "noise": {
+   "GFP": 9.951601028442383,
+   "RFP": 8.920415878295898,
+   "BFP": 23.95497703552246
+  },
+  "qc": "F06_P0.jpg"
+ },
+ {
+  "well": "F06",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 89,
+  "bf_range": 0.417,
+  "n_classic": 18,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 261.65142822265625,
+   "RFP": 50.31822204589844,
+   "BFP": 206.0
+  },
+  "noise": {
+   "GFP": 9.33657169342041,
+   "RFP": 5.18503999710083,
+   "BFP": 24.587753295898438
+  },
+  "qc": "F06_P1.jpg"
+ },
+ {
+  "well": "F06",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 188,
+  "bf_range": 0.681,
+  "n_classic": 182,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 254.92788696289062,
+   "RFP": 55.67839050292969,
+   "BFP": 197.0
+  },
+  "noise": {
+   "GFP": 9.149250984191895,
+   "RFP": 9.781439781188965,
+   "BFP": 22.650724411010742
+  },
+  "qc": "F06_P2.jpg"
+ },
+ {
+  "well": "F06",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 36,
+  "bf_range": 0.164,
+  "n_classic": 34,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 257.10302734375,
+   "RFP": 45.9841194152832,
+   "BFP": 198.0
+  },
+  "noise": {
+   "GFP": 9.362878799438477,
+   "RFP": 4.662267684936523,
+   "BFP": 23.548673629760742
+  },
+  "qc": "F06_P3.jpg"
+ },
+ {
+  "well": "H03",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 6,
+  "bf_range": 0.177,
+  "n_classic": 32,
+  "qc_flag": true,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 88.10917663574219,
+   "RFP": 27.73481559753418,
+   "BFP": 145.0
+  },
+  "noise": {
+   "GFP": 5.700389862060547,
+   "RFP": 2.9938738346099854,
+   "BFP": 18.580135345458984
+  },
+  "qc": "H03_P0.jpg"
+ },
+ {
+  "well": "H03",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 15,
+  "bf_range": 0.094,
+  "n_classic": 12,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 238.89706420898438,
+   "RFP": 37.82825469970703,
+   "BFP": 181.0
+  },
+  "noise": {
+   "GFP": 8.594446182250977,
+   "RFP": 3.2900686264038086,
+   "BFP": 22.458255767822266
+  },
+  "qc": "H03_P1.jpg"
+ },
+ {
+  "well": "H03",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 26,
+  "bf_range": 0.13,
+  "n_classic": 32,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 245.55776977539062,
+   "RFP": 42.36492156982422,
+   "BFP": 192.0
+  },
+  "noise": {
+   "GFP": 9.067829132080078,
+   "RFP": 3.452009916305542,
+   "BFP": 22.065786361694336
+  },
+  "qc": "H03_P2.jpg"
+ },
+ {
+  "well": "H04",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 69,
+  "bf_range": 0.386,
+  "n_classic": 58,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 243.97108459472656,
+   "RFP": 42.23674011230469,
+   "BFP": 389.0
+  },
+  "noise": {
+   "GFP": 9.397645950317383,
+   "RFP": 3.5526123046875,
+   "BFP": 122.6469955444336
+  },
+  "qc": "H04_P0.jpg"
+ },
+ {
+  "well": "H04",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 36,
+  "bf_range": 0.175,
+  "n_classic": 39,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 247.64625549316406,
+   "RFP": 44.445777893066406,
+   "BFP": 196.0
+  },
+  "noise": {
+   "GFP": 9.085916519165039,
+   "RFP": 3.6009414196014404,
+   "BFP": 24.423887252807617
+  },
+  "qc": "H04_P1.jpg"
+ },
+ {
+  "well": "H04",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 85,
+  "bf_range": 0.419,
+  "n_classic": 83,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 248.36026000976562,
+   "RFP": 41.443870544433594,
+   "BFP": 191.0
+  },
+  "noise": {
+   "GFP": 8.877941131591797,
+   "RFP": 3.4228122234344482,
+   "BFP": 21.8038387298584
+  },
+  "qc": "H04_P2.jpg"
+ },
+ {
+  "well": "H04",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 60,
+  "bf_range": 0.327,
+  "n_classic": 62,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 240.0355987548828,
+   "RFP": 38.389678955078125,
+   "BFP": 186.0
+  },
+  "noise": {
+   "GFP": 7.962408542633057,
+   "RFP": 4.144007205963135,
+   "BFP": 24.30167579650879
+  },
+  "qc": "H04_P3.jpg"
+ },
+ {
+  "well": "H05",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 82,
+  "bf_range": 0.376,
+  "n_classic": 10,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 254.8677215576172,
+   "RFP": 48.81098556518555,
+   "BFP": 202.0
+  },
+  "noise": {
+   "GFP": 9.583580017089844,
+   "RFP": 3.9436895847320557,
+   "BFP": 24.70587921142578
+  },
+  "qc": "H05_P0.jpg"
+ },
+ {
+  "well": "H05",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 16,
+  "bf_range": 0.105,
+  "n_classic": 11,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 258.7412414550781,
+   "RFP": 47.8944091796875,
+   "BFP": 206.0
+  },
+  "noise": {
+   "GFP": 8.94023323059082,
+   "RFP": 4.05860710144043,
+   "BFP": 25.682771682739258
+  },
+  "qc": "H05_P1.jpg"
+ },
+ {
+  "well": "H05",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 34,
+  "bf_range": 0.144,
+  "n_classic": 22,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 246.0742950439453,
+   "RFP": 42.18513107299805,
+   "BFP": 194.0
+  },
+  "noise": {
+   "GFP": 8.553226470947266,
+   "RFP": 3.4714269638061523,
+   "BFP": 24.431676864624023
+  },
+  "qc": "H05_P2.jpg"
+ },
+ {
+  "well": "H05",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 45,
+  "bf_range": 0.19,
+  "n_classic": 41,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 244.14556884765625,
+   "RFP": 40.24785614013672,
+   "BFP": 190.0
+  },
+  "noise": {
+   "GFP": 8.956028938293457,
+   "RFP": 3.431412696838379,
+   "BFP": 23.26923942565918
+  },
+  "qc": "H05_P3.jpg"
+ },
+ {
+  "well": "H06",
+  "pos": 0,
+  "source": "Cellpose",
+  "n_cells": 8,
+  "bf_range": 0.08,
+  "n_classic": 4,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 241.19895935058594,
+   "RFP": 38.826541900634766,
+   "BFP": 185.0
+  },
+  "noise": {
+   "GFP": 9.53042221069336,
+   "RFP": 3.4948647022247314,
+   "BFP": 20.616788864135742
+  },
+  "qc": "H06_P0.jpg"
+ },
+ {
+  "well": "H06",
+  "pos": 1,
+  "source": "Cellpose",
+  "n_cells": 5,
+  "bf_range": 0.085,
+  "n_classic": 6,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 247.0752410888672,
+   "RFP": 41.47168731689453,
+   "BFP": 192.0
+  },
+  "noise": {
+   "GFP": 8.757842063903809,
+   "RFP": 3.5725317001342773,
+   "BFP": 22.8829402923584
+  },
+  "qc": "H06_P1.jpg"
+ },
+ {
+  "well": "H06",
+  "pos": 2,
+  "source": "Cellpose",
+  "n_cells": 8,
+  "bf_range": 0.082,
+  "n_classic": 3,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 242.82577514648438,
+   "RFP": 37.26111602783203,
+   "BFP": 182.0
+  },
+  "noise": {
+   "GFP": 8.781380653381348,
+   "RFP": 3.293469190597534,
+   "BFP": 22.53611946105957
+  },
+  "qc": "H06_P2.jpg"
+ },
+ {
+  "well": "H06",
+  "pos": 3,
+  "source": "Cellpose",
+  "n_cells": 6,
+  "bf_range": 0.08,
+  "n_classic": 4,
+  "qc_flag": false,
+  "seg_threshold": 0.0,
+  "bg": {
+   "GFP": 240.00411987304688,
+   "RFP": 37.66983413696289,
+   "BFP": 182.0
+  },
+  "noise": {
+   "GFP": 8.83708667755127,
+   "RFP": 3.267589569091797,
+   "BFP": 21.480575561523438
+  },
+  "qc": "H06_P3.jpg"
+ }
+]
